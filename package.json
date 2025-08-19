@@ -1,0 +1,19 @@
+{
+  "name": "js-hw12-jest-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@vitest/coverage-v8": "^3.2.4",
+    "jsdom": "^26.0.0",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "typescript": "^5.3.3"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  }
+}
